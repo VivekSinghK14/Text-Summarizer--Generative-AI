@@ -3,7 +3,7 @@ import gradio as gr
 
 from transformers import pipeline
 
-text_summary = pipeline("summarization", model="sshleifer/distilbart-cnn-12-6", torch_dtype=torch.bfloat16)
+text_summary = pipeline("summarization", model="sshleifer/distilbart-cnn-12-6")
 
 
 # model_path = ("../Models/models--sshleifer--distilbart-cnn-12-6/snapshots" "/a4f8f3ea906ed274767e9906dbaede7531d660ff")
